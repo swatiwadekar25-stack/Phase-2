@@ -1,0 +1,121 @@
+body{
+    font-family: arial;
+    margin: 20px;
+    background-color: aliceblue;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    color: navy;
+    margin-bottom: 20px;
+    font-size: 35px;
+    font-weight: bold;
+    padding: 20px;
+    
+}
+h1:hover{
+    transform: scale(1.1);
+    color: rgb(238, 119, 39);
+}
+p{
+    color: rgb(73, 3, 40);
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-weight: normal;
+    padding: 10px;
+}
+form{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    border:2px solid navy;
+    display: inline-block;
+    width: 30%;
+    height:30%;
+}
+
+
+ div{
+    width: 100%;
+    height: 100%;
+     margin-bottom: 10px;
+     font-size: 20px;
+     text-align: center;
+     color: brown;
+ }
+   input[type="text"], input[type="email"]{
+     width: 50%;
+     padding: 10px;
+     border: 1px solid;
+     border-radius:10px;
+     font-size: 15px;
+     margin-top: 5px;
+     margin-bottom: 15px;
+   }
+   input:hover{
+    transform: scale(1.05);
+    box-shadow: red;
+   }
+   textarea{
+       width: 50%;
+       height: 100px;
+       padding: 10px;
+       border: 1px solid;
+       border-radius: 10px;
+       font-size: 15px;
+       margin-top: 5px;
+       margin-bottom: 15px;
+
+   }
+   textarea:hover{
+        transform: scale(1.05);
+        box-shadow: red;
+   }
+   lable{
+         font-size: 20px;
+   }
+    
+    
+    input[type=Reset]{
+        background-color: oldlace;
+        color: rgb(7, 7, 7);
+        padding: 20px;
+        border: 1px solid;
+        border-radius: 10px;
+        font-size: 25px;
+        cursor: pointer;
+    }
+    button{
+        background-color: orange;
+        color: black;
+        padding: 15px;
+        border: 1px solid;
+        border-radius: 10px;
+        font-size: 20px;
+        cursor: pointer;
+    }
+button a{
+    text-decoration: none;
+}
+    button :hover{
+        transform: scale(1.05);
+        box-shadow: red;
+ }
+ @media (max-width:900px){
+    form{
+        width: 80%;
+    }
+ }
+ @media (max-width:425px){
+    form{
+        width: 100%;
+        padding: 5px;
+        margin: 0;
+    }
+    lable strong{
+        font-size: 10px;
+  }
+  input[type="text"], input[type="email"]{
+    padding: 5px;
+  }
+ }

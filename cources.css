@@ -1,0 +1,144 @@
+body{
+    background-image: url(backg2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'poppins',sans-serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(27, 41, 36);
+    text-align: center;
+
+}
+
+header{
+    text-align: center;
+    margin-top: 40px;
+    padding: 40px 20px;
+    color: rgb(27, 25, 25);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    text-decoration:  double underline;
+}
+header:hover{
+    transform: translateY(10px);
+}
+nav{
+
+    margin-top: 15px;
+    border-radius: 8px;
+    padding: 10px;
+   
+   }
+   nav li{
+    display:inline-flex;
+    font-size: 25px;
+}
+nav ul{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+list-style: none;
+padding: 20px;
+margin: 20px;
+
+}  
+     
+   a{
+     padding: 5px 15px;
+     text-decoration:none;
+     color: rgb(5, 5, 5);
+     background-color: rgb(209, 217, 235);
+     display:inline-block;
+     border-radius: 5px;  
+     font-weight: bold;
+     transition: 0.03s;
+     padding: 5px;
+   }
+   
+   a:hover{
+           background-color: rgb(253, 248, 251);
+           color: navy;
+   }
+   
+ul{
+    list-style: none;
+    font-size: large;
+    
+}
+ul li:hover{
+    transform: translateY(5px);
+    box-shadow: blue;
+}
+
+.main-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 30px ;
+    align-items: flex-start;
+}
+
+h2{
+    color: brown;
+    font-size: 30px;
+    text-decoration: underline;
+}
+h2:hover{
+    transform: translateY(10px);
+}
+p{
+    font-size: 25px;
+    color: black;
+}
+
+.cources-containerr{
+    display: grid;
+    grid-template-columns: repeat(auto , minmax(280px,1fr));
+    gap: 25px;
+    padding: 40px 60px;
+    max-width: 1200px;margin: 0 auto;
+}
+
+.cources-card{
+    background: #fff;
+    border-radius: 15px ;
+    padding:25px ;
+    flex-direction:column;
+    box-shadow:0 8px 25px rgba(0,0,0,0,00);
+    transition: all 0 .3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid transparent;
+    cursor:pointer;
+}
+ .cources-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0,00);
+    border-color: black;
+ }
+
+ul li{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+footer{    
+    border-radius: 10px;
+    padding: 10px;
+    color: black;
+    font-size: 25px;
+}

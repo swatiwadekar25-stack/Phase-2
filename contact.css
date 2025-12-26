@@ -1,0 +1,88 @@
+body{
+  font-family: sans-serif;
+  background-image: url(contact.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction:column;
+  text-align: center;
+}
+
+
+nav{
+
+    margin-top: 15px;
+    border-radius: 8px;
+    padding: 10px;
+   
+   }
+     
+   a{
+     padding: 5px 15px;
+     text-decoration:none;
+     color: rgb(53, 28, 78);
+     display:inline-block;
+     border-radius: 5px;  
+     font-weight: bold;
+     transition: 0.03s;
+     padding: 5px;
+   }
+   
+   a:hover{
+           transform: translateY(1.1);
+           background-color: aliceblue;
+           
+   }
+   
+   nav li{
+       display:inline-flex;
+       font-size: 25px;
+   }
+   nav ul{
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 15px;
+   list-style: none;
+   
+   }
+ header{
+    color: #000;
+    justify-content: center;
+    margin: 14px;
+    padding: 7px;
+    text-align: center;
+    font-size: 25px;
+    text-decoration: double underline;
+   }
+ header:hover{
+   transform: translateY(10px);
+ }
+ p{
+  color: black;
+  
+ }
+ main{
+  color: brown;
+  text-decoration: underline;
+  text-align: center;
+  font-size: 30px;
+ }
+ main:hover{
+  transform: translateX(10px);
+ }
+ footer{
+   border-radius: 10px;
+   border: 10px;
+   color: #0f0606;
+   justify-content: center;
+   margin: 14px;
+   padding: 14px;
+   text-align: center;
+   font-size: 25px;
+ }
+ footer:hover{
+   transform: translateY(10px);
+ }
+ 

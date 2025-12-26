@@ -1,0 +1,147 @@
+body{
+    background-image: url('feedback.jpg');
+    background-position:center;  
+    background-repeat: no-repeat;
+    background-size:cover; 
+    font-family: sans-serif;
+    margin: auto;
+    padding: auto;
+    text-align: center;
+}
+
+header{
+    border-radius: 25px;
+    border: 0cap;
+}
+header:hover{
+     transform: translateY(10px);
+}
+main{
+    margin:10px;
+    padding: 10px;
+    border-radius:100px;
+    box-shadow: inset;
+
+}
+
+h2{
+    text-decoration: underline;
+    font-size: 40px;
+}
+h2:hover{
+    transform: translateY(9px);
+}
+p{
+    font-size:20px;
+    font-weight: bold;
+}
+nav{
+
+    margin-top: 15px;
+    border-radius: 100px;
+    padding: 10px;
+   
+   }
+     
+   a{
+     padding: 5px 15px;
+     text-decoration:none;
+     color: rgb(53, 28, 78);
+     background-color: rgb(110, 189, 241);
+     display:inline-block;
+     border-radius: 5px;  
+     font-weight: bold;
+     transition: 0.03s;
+     padding: 5px;
+   }
+   
+   a:hover{
+           background-color: rgb(227, 228, 235);
+           color: navy;
+   }
+   
+   nav li{
+       display:inline-flex;
+       font-size: 25px;
+   }
+   nav ul{
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 15px;
+   list-style: none;
+   
+   }
+lable{
+    font-size: 20px;
+    font-weight: bold;
+    gap: 10px;
+}
+
+placeholder{
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+
+
+
+textarea,select,
+input[type="text"],input[type="email"],
+input[type="radio"],input[type="submit"],
+ input[type="adress"],input[type="reset"]{
+    font-size: 1em;
+     width:199px ;
+     padding: 12px;
+     border: 2px solid;
+     border-radius: 20px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   footer{
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+
+   }

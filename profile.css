@@ -1,0 +1,182 @@
+body {
+   background-image: url(img.jpg);
+   background-position:center;
+   background-repeat: no-repeat;
+   background-size: cover;
+    display: flex;
+    flex-direction: column;
+    text-align: center
+   }
+    
+
+   div{
+       text-align: center;
+       flex-wrap: wrap;
+
+   }
+
+   nav{
+
+      margin-top: 15px;
+      border-radius: 8px;
+      padding: 10px;
+     
+     }
+       
+     a{
+       padding: 5px 15px;
+       text-decoration:none;
+       color: rgb(53, 28, 78);
+       background-color: rgb(213, 192, 219);
+       display:inline-block;
+       border-radius: 5px;  
+       font-weight: bold;
+       transition: 0.03s;
+       padding: 5px;
+     }
+     
+     a:hover{
+             background-color: rgb(227, 228, 235);
+             color: navy;
+     }
+     
+     nav li{
+         display:inline-flex;
+         font-size: 25px;
+     }
+     nav ul{
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 15px;
+     list-style: none;
+     
+     }
+img{
+   background-color: rgb(235, 243, 243);
+   width: 250px;
+   height: 250px;
+   border-radius: 50%;
+   border: 3px solid #333;
+   box-shadow: 0px 4px 8px gray;
+   display: block;
+   margin: 20px auto;
+   object-fit: cover;
+} 
+
+img:hover{
+    transform: translateY(-6px);
+    box-shadow: #333;
+    
+}
+
+
+header{
+   border-radius: 0%;
+   border: #333;
+   counter-reset: section;
+   color: #290c0c;
+   text-align: center;
+   text-decoration:double underline;
+   font-size: 20px;
+}
+
+h2{
+    color: brown;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+h3{
+   background-color: rgb(232, 235, 232);
+   text-align: center;
+   color: rgb(207, 108, 95);
+   padding: 10px;
+   font-size: 20px;
+   text-transform: uppercase;
+   border-bottom: 2px solid #ccc;
+   padding-bottom: 10px;
+}
+
+.card-container{
+   display:flex;
+   gap:50px;
+   justify-content: center;
+   grid-template-columns: repeat(4, 1fr);
+
+}
+.main{
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+}
+.card{
+   text-align: center;
+    width:300px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    font-family: sans-serif;
+    font-size: 20px;
+
+}
+
+.card :hover{
+   text-align: center;
+   transform: translateY(-6px);
+   box-shadow: 0 12px 30px rgba(217, 9, 236, 0.12);
+ }
+
+.flex-item{
+   height: 350px;
+   width: 250px;
+   background-color: white;
+   text-align: center;
+   margin: 15px;
+   display: inline-block;
+   border: 1px solid #ccc;
+   box-shadow: 0px 5px 25px #aaa;
+   border-radius: 10px;
+}
+
+
+.flex-container{
+   text-align: center;
+    display: flex;
+    justify-content: center;
+    height:380px;
+    background-color: lightblue;
+}
+
+footer{
+   color: rgb(9, 10, 10);
+   font: weight 200px;;
+   text-align: center;
+   font-size: 25px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

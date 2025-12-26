@@ -1,0 +1,117 @@
+body{
+    background-image: url(backg2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    border: radius 200px;
+    border: 100px;
+    margin: 10px;;
+    padding: 10px;
+
+}
+
+a{
+color:rgb(26, 24, 12);
+text-decoration: underline;
+}
+a:hover{
+transform: translateY(10px);
+background-color: rgb(219, 79, 110);
+}
+a{
+ color:rgb(26, 24, 12);
+ text-decoration: underline;
+
+}
+
+header{
+     
+     border-radius: 20px;
+     border: #000;
+     color: rgb(53, 7, 218);
+     justify-content: center;
+     margin: 14px;
+     padding: 7px;
+}
+header:hover{
+   transform: translateY(10px);
+}
+nav{
+
+ margin-top: 15px;
+ border-radius: 8px;
+ padding: 10px;
+
+}
+  
+a{
+  padding: 5px 15px;
+  text-decoration:none;
+  color: rgb(53, 28, 78);
+  display:inline-block;
+  border-radius: 5px;  
+  font-weight: bold;
+  transition: 0.03s;
+  padding: 5px;
+}
+
+a:hover{
+  transform: translateY(1.1);
+  box-shadow: blue;
+  background-color: rgb(144, 201, 209);
+  color: rgb(18, 22, 22);
+}
+
+nav li{
+    display:inline-flex;
+    font-size: 25px;
+}
+nav ul{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+list-style: none;
+padding: 20px;
+margin: 20px;
+
+}
+
+main{
+ color: brown;
+ font-size: 25px;
+ text-decoration:underline;
+
+}
+main:hover{
+   transform: translateY(10px);
+   box-shadow: blue;
+}
+ 
+p{
+ color: black;
+ font-size: x-large;
+}
+img{
+    background-color: rgb(117, 138, 156);
+    width: 600px;
+    height: 300px;
+    border-radius: 60px;
+    border: #000;
+    margin: 16px;
+    padding: 10px;
+}
+img:hover{
+    transform: translateY(10px);
+    box-shadow: blue;
+}
+ 
+ footer{
+    border-radius: 0%;
+    color: #000;
+    padding: 0%;
+    text-align: center;
+    margin-top: auto;
+    font-size: large;
+ }

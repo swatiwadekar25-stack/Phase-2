@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <h1>Feedback Form</h1>(UI Makeover)
+    <p>Your feedback matters to us. Kindly rate your experience and let us
+       know how we can do better next time.</p>
+
+    <form action="#">
+        <div class="form-card">
+           <label for="Name"><strong>Full Name:</strong></label>
+           <input type="text" id="Name" name="Name" placeholder="Full Name.." required><br>
+
+           <label for="Email"><strong>Email:</strong></label>
+           <input type="text" id="Email" name="Email" placeholder="Your Email.."required><br>
+
+           <label for="Address"><strong>Address:</strong></label>
+           <input type="text" id="Address" name="Address" placeholder="Your Address.."required><br>
+
+    
+
+           <label for="Mobile No."><strong>Mobile No.</strong></label>
+           <input type="text" id="Mobile No." name="Mobile No." placeholder="Mobile No." required><br>
+
+        </div>
+            <div class="form-card">
+
+                <label for="State"><strong>State:</strong></label> 
+                <select id="State" name="State" required> 
+                <option value="Choose">Choose</option>
+                <option value="Maharashtra">Maharashtra</option> 
+                <option value="Tamilnadu">Tamilnadu</option> 
+                <option value="Gujrat">Gujrat</option> 
+                <option value="Himachal Pradesh">Himachal Pradesh</option> 
+                <option value="Nagaland">Nagaland</option> 
+                <option value="Manipur">Manipur</option> 
+                <option value="Delhi">Delhi</option> 
+                <option value="Karnatak">Karnatak</option> 
+                <option value="Other">Other</option>
+            </select><br><br>
+        </div>
+    
+        
+        <div class="form-card">
+
+
+                <label for="District"><strong>District:</strong></label> 
+                <select id="District" name="District" required> 
+                <option value="Choose">Choose</option>
+                <option value="Amravati">Amravati</option> 
+                <option value="Gadchiroli">Gadchiroli</option> 
+                <option value="Ratnagiri">Ratnagiri</option> 
+                <option value="Nanded">Nanded</option> 
+                <option value="Bhandara">Bhandara</option> 
+                <option value="Yavatmal">Yavatmal</option> 
+                <option value="Nagpur">Nagpur</option> 
+                <option value="Pune">Pune</option> 
+                <option value="Other">Other</option>
+                </select><br><br>
+                </div>
+            <div class="form-card">
+          <label for="Comment"><strong>Comment:</strong></label><br>
+          <textarea id ="comments" name="comments" rows="5"reguired placeholder="Write your comment here......" ></textarea><br><br>
+        </div>
+        <div class="form-card">
+            <label for="rating"></label>
+
+    <div class="form-card">       
+    <label><strong>How was our product?</strong></label><br><br>
+
+    <input type="radio" id="Very Nice" name="feedback" value="Very Nice">
+    <label for="Very Nice">😊Very Nice </label> <br><br>
+
+    <input type="radio" id="Excellent" name="feedback" value="Excellent">
+    <label for="Excellent">🤩Excellent</label><br><br>
+<!-- 
+    <input type="radio" id="good" name="feedback" value="good">
+     <label for="good">😄Good</label><br><br>
+
+    <input type="radio" id="bad" name="feedback" value="Bad">
+  <label for="bad">😕Bad</label><br><br> -->
+
+    <input type="radio" id=" very bad" name="feedback" value=" Very Bad">
+    <label for=" Very Bad">😡Very Bad</label><br><br>
+    </div> 
+    
+    </form>
+    
+    <button><a href="thanku.jpeg">Submit</a></button>
+
+</body>
+</html>
